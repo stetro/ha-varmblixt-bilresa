@@ -17,7 +17,7 @@ and needs no helper entities.
 
 ## Import
 
-[![Open your Home Assistant instance and show the blueprint import dialog with a specific blueprint pre-filled.](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2Fstetro%2Fha-varmblixt-bilresa%2Fblob%2Fmain%2Fikea_varmblixt_bilesa.yaml)
+[![Open your Home Assistant instance and show the blueprint import dialog with a specific blueprint pre-filled.](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2Fstetro%2Fha-varmblixt-bilresa%2Fblob%2Fmain%2Fikea_varmblixt_bilresa.yaml)
 
 After importing, create a new automation from the blueprint and select:
 
@@ -35,7 +35,7 @@ Button event entities are typically named `event.<device>_button_1` and
 
 ## Manual installation
 
-Copy `blueprints/automation/ikea/ikea_varmblixt_bilresa.yaml` to
+Copy `ikea_varmblixt_bilresa.yaml` to
 `/config/blueprints/automation/ikea/` and restart Home Assistant. No restart is
 required for a newly added blueprint; a restart is needed when replacing an
 existing file because Home Assistant caches loaded blueprints.
